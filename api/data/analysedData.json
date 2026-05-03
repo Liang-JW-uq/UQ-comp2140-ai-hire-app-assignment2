@@ -1,0 +1,79 @@
+[
+{
+"title": "Frontend Developer",
+"totalInterviews": 2,
+"completedInterviews": 2,
+"avarageOverallScore": 62.5,
+"avarageSentimentScore": 62.5,
+"overallAnalysis": "Scores range from very strong to very weak, indicating a significant skill gap between candidates. One applicant performed exceptionally well, while the other struggled significantly with basic concepts.",
+"sentimentAnalysis": "The average sentiment is neutral-positive, but individual sentiments vary widely from positive to negative.",
+"templateRecommendations": "To meet hiring quotas, consider refining the template to better differentiate between junior and senior candidates. Introduce tiered questions to assess foundational knowledge for junior roles and advanced problem-solving/architectural design for senior roles. This might involve creating separate templates for different experience levels.",
+"topApplicants": [
+{
+"applicantId": 2,
+"applicantEmail": "alice.tan@com.my",
+"overallScore": 85,
+"sentimentScore": 80,
+"remarks": "Applicant showed strong understanding of React and frontend frameworks. Answered scenario-based questions confidently and demonstrated good problem-solving skills."
+}
+]
+},
+{
+"title": "Backend Developer",
+"totalInterviews": 2,
+"completedInterviews": 2,
+"avarageOverallScore": 60,
+"avarageSentimentScore": 57.5,
+"overallAnalysis": "Scores are moderate to low, suggesting a need for more candidates with solid backend fundamentals. One candidate showed competence, while the other struggled significantly.",
+"sentimentAnalysis": "The average sentiment is neutral, with one neutral and one negative candidate. This indicates a general lack of confidence or difficulty in answering questions.",
+"templateRecommendations": "The current template appears to identify candidates with some knowledge but also highlights those lacking basics. To meet hiring quotas, refine questions to better assess practical experience with common backend frameworks, API design, and database interactions. Incorporate more practical coding challenges or system design questions to gauge problem-solving abilities effectively.",
+"topApplicants": [
+{
+"applicantId": 3,
+"applicantEmail": "brian.lee@com.my",
+"overallScore": 72,
+"sentimentScore": 65,
+"remarks": "Applicant demonstrated familiarity with Node.js and database design. Some answers were brief and lacked detailed examples, but overall a competent candidate."
+}
+]
+},
+{
+"title": "Full Stack Developer",
+"totalInterviews": 1,
+"completedInterviews": 1,
+"avarageOverallScore": 90,
+"avarageSentimentScore": 85,
+"overallAnalysis": "Excellent performance from the single applicant, indicating strong capabilities and a deep understanding of full-stack development.",
+"sentimentAnalysis": "Very positive sentiment, reflecting high confidence and expertise during the interview.",
+"templateRecommendations": "The current template appears effective in identifying highly skilled full-stack candidates. To meet hiring quotas, the focus should be on attracting more candidates of this caliber. Ensure the template questions continue to cover both the breadth and depth required for full-stack competencies, perhaps by incorporating more complex, real-world scenario-based questions.",
+"topApplicants": [
+{
+"applicantId": 4,
+"applicantEmail": "cheryl.wong@com.my",
+"overallScore": 90,
+"sentimentScore": 85,
+"remarks": "Applicant showed excellent problem-solving skills and a deep understanding of both frontend and backend development. Very confident in explaining architectural decisions and best practices."
+}
+]
+},
+{
+"title": "Finance Manager",
+"totalInterviews": 5,
+"completedInterviews": 5,
+"avarageOverallScore": 42,
+"avarageSentimentScore": 47,
+"overallAnalysis": "Consistently low overall scores across all applicants, indicating a significant lack of suitable candidates or potential issues with the interview template's alignment with candidate skills.",
+"sentimentAnalysis": "Predominantly negative sentiment across all applicants, reflecting widespread candidate struggles, lack of confidence, and difficulty in articulating answers.",
+"templateRecommendations": "The current template for Finance Manager is yielding very low scores, making it challenging to meet hiring quotas. It is critical to review and revise the template questions. Consider if the questions are too difficult, too vague, or not directly aligned with the actual job requirements. Break down complex questions, provide more context in scenario-based questions, or include questions that allow candidates to showcase practical experience and problem-solving in financial contexts. Reassessing the job description and candidate expectations might also be beneficial.",
+"topApplicants": [
+{
+"applicantId": 3,
+"applicantEmail": "ian.wong@com.my",
+"overallScore": 50,
+"sentimentScore": 55,
+"remarks": "Applicant had some knowledge of financial planning but struggled with practical examples. Needs improvement in analytical thinking and decision-making."
+}
+]
+}
+]
+

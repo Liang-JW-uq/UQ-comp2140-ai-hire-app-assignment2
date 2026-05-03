@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "sim-hire-app",
+  "private_key_id": "7277a03bf50157d9061949288d589aee98f34d5d",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDa4ub2LzZRJxBH\nokaipcnUnutFlCLJzmJJM1bikvXzo5cVB4npCw4qu0V2wnB1L9NqFjVTSg+jZb0W\nZpah6Cq/SwkOHhzzvZUAf4h/K50UW3YOHeURaKkNIbnTy0fdtfurz/J2phLNr3v/\n9dq8fBJwC0Sk3gKF1nb4glUblcm9KYzNEVZb3yB3rh/yPYBmcekdMFuF+TCfRWU/\nGWmCY/uyBRKS0z+WZOROU14qmj+PxBvpHtHrS3AWYlEiKLc3fwoawlM9n+Vjdp0F\nv4PVut6Ymc03PSyXWI2+Axs7l7TDqGigAlCnNPbfpcdqtsWeh3DAubgxagvov/kk\nEuPPTJlXAgMBAAECggEARuu+/uRUOp4oGbW8IkYKa8BkJcK2NOIQmXwvejE4zMzk\nDnXHWwFwgSr1emHM00OAQj7Y31g/UeeMiT4LL4GMnDehQvhB1D3IkgVAgkfs2OQ7\nj55jEq1xHOahEb0rV2x4E3bIrmXn8MobqNcNnQWsaa5U+wBOG/Rdzu5XyhzR5V5/\n0BF9pSkHj5KPThay63nfs6YjsHO+9iL7G3VtFfUzjyVP6VeLP3HsOwMT4muc+mzu\nkKv2JJL3uvO3I3CRo810gNXyjK+jetspQKnHWoRLCbCUJtq6IoDwWG0D8mzXYlv3\njfzbDwaP6fxs7jtJmyD3ylCy33qCHhtajzFWUGGqkQKBgQD98gFeNoiV0f6P9LUH\n7xydRgykEoCVU6TtwlDgiejdSga0+6sGJ1UVCjzN4Qhow1NwCj8XX04c5hMBG9p7\n5643GgD4j4g7fKWO764+HT/VxA7Db98djsZ94ybXDvz3MtDi1+dGUi+iKCwNcgCJ\n4qwHDiBBJ/9N7ZK2XcoZEKSiRwKBgQDcqEeLUmaV0+mZzt1l3i2Zp5TCoC/jAtWT\na+w+cuL2LwgA6MODw6rslJ+gu0lavk/OpoZJ31YbSu+R6HJfyc7IeYT0rg3S+E7W\npLlXwKu4rVeUZ1/IaFLCKywSUWbGqmDC7GgpPRzUGSdo/AS/wJ/Q1QHLR+wFmoTz\n/rmd2JtIcQKBgFBeN8qeTanEtODQXD6vkQnBMpz2chVQTIEmnzwAyV7HX8oFYAHp\njsbC3610i5nEP3LU+1SlR+5jbh5Kt2HBV+R+aVJA8qeI8kiDWEy2Kw63Jsj5bc5H\n8k/DBPbI+owtW+h+1eXuer7CIfb7XmpE/5aYBOM6ClWaW3U1x5EZMFFfAoGAB44r\nhPW5VYAAC6gtpINLBGvciB18BkXekkGrwSel5dAOchmGOEjG3XrpTFOdW2IQ0X6a\nMoVXKXATa+eNowIB9pNSnh4nkwW1jVvujLaoKpak3Qv9F5ua2dMomyf2YO8MiSAX\nIPJavlhuJQYcE4TA9CGXAiLgTgDQdJpQOLtl9cECgYAvqKiumMiFj9t+Nn8Rm9K6\ndqO5wPDe7t0W+EBGebuW3d4jPDr9dhFzaUJbScbuvCGQiZ1Ez3kKFeeIK7KJjIg+\nMwwSDrQB4JV1ldqY58ATLju1Woe01R1SbfA1ep1deGjF7axyIfvoMl/KKNN2x2EL\n7EJ/g5kTYekHgauLwaMV5w==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@sim-hire-app.iam.gserviceaccount.com",
+  "client_id": "117646591524139363659",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40sim-hire-app.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
